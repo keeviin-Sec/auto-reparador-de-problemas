@@ -51,3 +51,27 @@ Selecciona la opción deseada en el menú interactivo (1 a 4 para diagnosticar/r
 EJECUCIÓN MANUAL DESDE POWERSHELL (opcional)
 
 powershell -NoProfile -ExecutionPolicy Bypass -File .\src\auto_reparador.ps1
+
+
+USO EN ENTORNOS LINUX
+
+Otorga permisos de ejecución (si aún no los tiene):
+
+Bash
+chmod +x src/auto_reparador_unix.sh
+Ejecuta el script:
+
+Bash
+./src/auto_reparador_unix.sh
+
+
+USO EN macOS
+
+Opción gráfica: Haz doble clic en Iniciar_Reparador_Mac.command. Si Gatekeeper muestra un aviso la primera vez, haz clic derecho → Abrir.
+
+Opción por terminal:
+
+Bash
+chmod +x Iniciar_Reparador_Mac.command src/auto_reparador_unix.sh
+./Iniciar_Reparador_Mac.command
+
